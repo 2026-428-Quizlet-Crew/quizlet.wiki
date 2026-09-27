@@ -15,4 +15,4 @@ Welcome to Quizlet But Good! This project aims to create a free, Quizlet-like CL
   - [Deliverable #2](https://github.com/ABCambridge/quizlet/wiki/Deliverables#deliverable-2-organization)
 - [[ Status Reports ]]
 - [[ Meeting Notes ]]
-  - [9/22/26]
+  - [9/22/26](https://github.com/ABCambridge/quizlet/wiki/Meeting-Notes#922)
