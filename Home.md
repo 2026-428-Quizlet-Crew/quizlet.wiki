@@ -1,6 +1,12 @@
-Welcome to Quizlet But Good! This project aims to create a free version of Quizlet that does all things that we wish Quizlet would do and none of the things we wish it didn't.
+Welcome to Quizlet But Good! This project aims to create a free, Quizlet-like CLI program (or possibly a website) with potential features such as:
 
-In this wiki, you will be able to find our project updates, our org chart, and view how things are coming alond.
+- Loading flashcard sets saved on your device
+- Simple study games
+- Timed tests/quizes
+- Tracking and graphing learning progress over time
+- Targeting knowledge gaps (frequently missed flashcards)
+- Auto-generating questions
+  - given a formula, provide randomized values for variables, and check the user's answers against the computed solution
 
 ## Wiki Contents
 
