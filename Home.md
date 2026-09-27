@@ -1,3 +1,4 @@
+## Description
 Welcome to Quizlet But Good! This project aims to create a free, Quizlet-like CLI program (or possibly a website) with potential features such as:
 
 - Loading flashcard sets saved on your device
