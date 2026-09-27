@@ -2,7 +2,7 @@ Welcome to Quizlet But Good! This project aims to create a free version of Quizl
 
 In this wiki, you will be able to find our project updates, our org chart, and view how things are coming alond.
 
-# Contents
+## Wiki Contents
 
 - [[ Deliverables ]]
   - [Deliverable #1](https://github.com/ABCambridge/quizlet/wiki/Deliverables#deliverable-1-team-members)
