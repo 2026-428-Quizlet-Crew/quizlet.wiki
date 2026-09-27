@@ -1,0 +1,92 @@
+## 9/22
+<ol>
+  <li>
+    <b>Group Roles</b>
+    <ul>
+      <li>Project manager intern (unpaid*): Ethan Rushforth</li>
+      <li>Chief Architect: Connor Harvey</li>
+      <li>What are we good at?</li>
+      <li>
+        Organization affects architecture, so we can set aside specifics until
+        after we have an idea of what we’re making
+      </li>
+    </ul>
+  </li>
+  <li>
+    <b> What features do we want to include?</b>
+    <ul>
+      <li>
+        Essential
+        <ul>
+          <li>Normal flashcards - with user-specified subsets</li>
+          <li>Flashcard Quizzes</li>
+          <li>Toggleable settings</li>
+          <li>Test mode</li>
+          <li>Save/load flashcard files (csv for now)</li>
+        </ul>
+      </li>
+      <li>
+        Target
+        <ul>
+          <li>UI interface</li>
+          <li>Auto-generated questions</li>
+          <li>
+            Flashcard Plus (generate random values for the assigned variables
+            within)
+          </li>
+        </ul>
+      </li>
+      <li>
+        Stretch
+        <ul>
+          <li>
+            AI- powered concept checking (NOT word-for-word answer required)
+          </li>
+          <li>Website/cloud storage + accounts</li>
+          <li>Games (hangman???)</li>
+        </ul>
+      </li>
+      <li>
+        Super-stretch
+        <ul>
+          <li>Mobile app</li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+</ol>
+<b>Notes</b>
+<ul>
+  <li>
+    DevOps
+    <ul>
+      <li>
+        Andrew
+        <ul>
+          <li>environments</li>
+          <li>maintaining linting and coding style</li>
+          <li>packaging and configuration</li>
+          <li>CI/CD</li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+
+  <li>
+    UI department
+    <ul>
+      <li>Ethan - double duty as project manager</li>
+      <li>Justin - Frontend development</li>
+    </ul>
+  </li>
+  <li>Connor - Chief Architect/ Business Logic</li>
+  <li>
+    Function Logisticians (under connor(?))
+    <ul>
+      <li>Anna</li>
+      <li>Brayden</li>
+    </ul>
+  </li>
+  <li>Work in pairs—non-hierarchal</li>
+  <li>Andrew + Justin: UI & DevOps</li>
+</ul>
