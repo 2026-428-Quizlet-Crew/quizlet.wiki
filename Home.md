@@ -10,7 +10,7 @@ Welcome to Quizlet But Good! This project aims to create a free, Quizlet-like CL
 
 ## Wiki Contents
 
-- Deliverables
+- [[ Deliverables ]]
   - [Deliverable #1](https://github.com/ABCambridge/quizlet/wiki/Deliverables#deliverable-1-team-members)
   - [Deliverable #2](https://github.com/ABCambridge/quizlet/wiki/Deliverables#deliverable-2-organization)
 - Status Reports (download `.ods` files)
