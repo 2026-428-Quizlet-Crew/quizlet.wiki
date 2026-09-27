@@ -5,6 +5,6 @@ In this wiki, you will be able to find our project updates, our org chart, and v
 # Contents
 
 - [[ Deliverables ]]
-  - Deliverable #1
-  - Deliverable #2
+  - [Deliverable #1](https://github.com/ABCambridge/quizlet/wiki/Deliverables#deliverable-1-team-members)
+  - [Deliverable #2](https://github.com/ABCambridge/quizlet/wiki/Deliverables#deliverable-2-organization)
 - [[ Status Reports ]]
