@@ -9,3 +9,42 @@
 ## Deliverable 2: Organization
 
 <img width="1056" height="816" alt="org-chart" src="https://github.com/user-attachments/assets/c21e03da-8cb3-4ecb-a780-a5c5bcaf205e" />
+
+## Deliverable 3: Requirements
+
+### Release Features
+
+By the end of this project, we aim to have all of these features. _Italicized_ items are non-negotiable and cannot be dropped or postponed to a future update without crippling the release version.
+
+- _Flashcards — create and use digital flashcards_
+  - _Save (and load) flashcard decks_
+    - Cloud storage
+  - _Edit existing decks_
+  - _"definition" flashcards — expect the answer to be an exact match_
+  - _"concept" flashcards — user-graded, answer may not be an exact match but should identify key points_
+  - "function" flashcards — define a set of variables and the function that produces the answers, then randomize values each time
+    - restrict answer & variables to "neat" values (must be integers, max/min values, etc)
+    - display variables within a word problem (or set of word problems) provided when building
+- _Study mode — present a random flashcard's question, take user input, score 
+- Test/Quiz mode — multiple choice/matching/fill-in-the-blank questions based on a flashcard deck
+    - Define allowed question types per card and randomize from that list
+- Production UI (CSS formatting, menu navigation, animations, etc)
+
+### Future Features
+
+Features in this section are to be implemented only after the release project is complete. Any new features (or extensions of features) not already required by the previous section must fall into this category. This section represents features to be added in _ANY_ future version, not just the next.
+
+- Flashcards
+  - Update "concept" flashcard grading 
+    - addition of an (optional) AI model that can determine whether a free-response answer is conceptually identical
+      - AI grading can be overridden by the user
+  - Histogram showing learning progress over time for a given deck
+    - possibly as detailed as by card
+    - reuse data to target frequently missed
+  - "sequential" flashcards — place a series of events/steps in order
+    - "flowchart" flashcards cards — similar to sequential, but for non-linear processes
+  - "checkbox" flashcards — have multiple correct answers
+    - can be free-response
+    - apply either exact or approximate answer-checking (or AI checker, if implemented)
+- Generated games
+- Convert to a mobile app
