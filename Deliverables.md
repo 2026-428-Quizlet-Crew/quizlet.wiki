@@ -25,7 +25,7 @@ By the end of this project, we aim to have all of these features. _Italicized_ i
   - "function" flashcards — define a set of variables and the function that produces the answers, then randomize values each time
     - restrict answer & variables to "neat" values (must be integers, max/min values, etc)
     - display variables within a word problem (or set of word problems) provided when building
-- _Study mode — present a random flashcard's question, take user input, score 
+- _Study mode — present a random flashcard's question, take user input, score response_
 - Test/Quiz mode — multiple choice/matching/fill-in-the-blank questions based on a flashcard deck
     - Define allowed question types per card and randomize from that list
 - Production UI (CSS formatting, menu navigation, animations, etc)
@@ -48,3 +48,14 @@ Features in this section are to be implemented only after the release project is
     - apply either exact or approximate answer-checking (or AI checker, if implemented)
 - Generated games
 - Convert to a mobile app
+
+### Target Schedule
+
+#### Demo 1 (prototype):
+- Required features completed
+- Simple UI (could be CLI)
+
+#### Demo 2 (beta):
+- 
+
+#### Demo 3 (release):
