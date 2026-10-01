@@ -51,7 +51,7 @@ Features in this section are to be implemented only after the release project is
     - apply either exact or approximate answer-checking (or AI checker, if implemented)
   - Custom flashcard API — allow advanced users to create their own flashcard types, so long as they create the right interface 
     - provide some kind of package?
-  - Cloud storage of decks
+  - Cloud storage for decks
 - Games
 - Convert to a mobile app
 
