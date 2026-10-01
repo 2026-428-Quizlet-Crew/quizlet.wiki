@@ -50,7 +50,6 @@ Features in this section are to be implemented only after the release project is
 - Convert to a mobile app
 
 ### Target Schedule
-
 ***
 
 #### Demo 1 (prototype):
