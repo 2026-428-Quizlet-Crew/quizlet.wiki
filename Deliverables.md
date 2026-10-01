@@ -49,7 +49,7 @@ Features in this section are to be implemented only after the release project is
   - "checkbox" flashcards — have multiple correct answers
     - can be free-response
     - apply either exact or approximate answer-checking (or AI checker, if implemented)
-  - Custom flashcard API — allow advanced users to create their own flashcard types, so long as they declare the right interface 
+  - Custom flashcard API — allow advanced users to create their own flashcard types, so long as they create the right interface 
     - provide some kind of package?
   - Cloud storage of decks
 - Games
