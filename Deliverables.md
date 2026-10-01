@@ -18,7 +18,6 @@ By the end of this project, we aim to have all of these features. _Italicized_ i
 
 - _Flashcards — create and use digital flashcards_
   - _Save (and load) flashcard decks_
-    - Cloud storage
   - _Edit existing decks_
   - _"definition" flashcards — expect the answer to be an exact match_
   - _"concept" flashcards — user-graded, answer may not be an exact match but should identify key points_
@@ -46,16 +45,22 @@ Features in this section are to be implemented only after the release project is
   - "checkbox" flashcards — have multiple correct answers
     - can be free-response
     - apply either exact or approximate answer-checking (or AI checker, if implemented)
-- Generated games
+  - Cloud storage of decks
+- Games
 - Convert to a mobile app
 
 ### Target Schedule
 
 #### Demo 1 (prototype):
-- Required features completed
+- Required feature logic completed
 - Simple UI (could be CLI)
 
 #### Demo 2 (beta):
-- 
+- Function flashcards (partial)
+- Test/Quiz mode (partial)
+- More developed UI (definitely not CLI, but not necessarily pretty either)
 
 #### Demo 3 (release):
+- Bug-free (as far as we can tell)
+- All planned features complete
+- Production UI complete
