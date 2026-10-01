@@ -1,5 +1,5 @@
 ## Description
-Welcome to `Quizlet But Good`! This project aims to create a free, Quizlet-like website to help students study. You can see our proposed feature list [here](https://github.com/ABCambridge/quizlet/wiki/Deliverables#deliverable-3-requirements).
+Welcome to `Quizlet But Good`! This project aims to create a free, Quizlet-like website designed to help students study a variety of topics. You can see our proposed feature list [here](https://github.com/ABCambridge/quizlet/wiki/Deliverables#deliverable-3-requirements).
 
 ## Wiki Contents
 
