@@ -49,8 +49,9 @@ Features in this section are to be implemented only after the release project is
 - Games
 - Convert to a mobile app
 
-### Target Schedule
 ***
+
+### Target Schedule
 
 #### Demo 1 (prototype):
 - Required feature logic completed
