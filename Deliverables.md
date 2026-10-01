@@ -1,4 +1,4 @@
-## Deliverable 1: Team Members
+# Deliverable 1: Team Members
 - Andrew Cambridge
 - Anna Egbert
 - Brayden Walker
@@ -6,15 +6,17 @@
 - Ethan Rushforth
 - Justin Palmer
 
-## Deliverable 2: Organization
+# Deliverable 2: Organization
 
 <img width="1056" height="816" alt="org-chart" src="https://github.com/user-attachments/assets/c21e03da-8cb3-4ecb-a780-a5c5bcaf205e" />
 
-## Deliverable 3: Requirements
+# Deliverable 3: Requirements
 
-### Release Features
+## Release Features
 
-By the end of this project, we aim to have all of these features. _Italicized_ items are non-negotiable and cannot be dropped or postponed to a future update without crippling the release version.
+By the end of this project, we aim to have all of these features. 
+> [!NOTE]
+>_Italicized_ items are non-negotiable and cannot be dropped or postponed to a future update without crippling the release version.
 
 - _Flashcards — create and use digital flashcards_
   - _Save (and load) flashcard decks_
@@ -29,9 +31,12 @@ By the end of this project, we aim to have all of these features. _Italicized_ i
     - Define allowed question types per card and randomize from that list
 - Production UI (CSS formatting, menu navigation, animations, etc)
 
-### Future Features
+## Future Features
 
-Features in this section are to be implemented only after the release project is complete. Any new features (or extensions of features) not already required by the previous section must fall into this category. This section represents features to be added in _ANY_ future version, not just the next.
+Features in this section are to be implemented only after the release project is complete. This section represents features to be added in ANY future version, not necessarily the next.
+
+> [!IMPORTANT]
+> Any new features (or extensions of features) not already required by the previous section must fall into this category. 
 
 - Flashcards
   - Update "concept" flashcard grading 
@@ -49,20 +54,18 @@ Features in this section are to be implemented only after the release project is
 - Games
 - Convert to a mobile app
 
-***
+## Target Schedule
 
-### Target Schedule
-
-#### Demo 1 (prototype):
+### Demo 1 (prototype):
 - Required feature logic completed
 - Simple UI (could be CLI)
 
-#### Demo 2 (beta):
+### Demo 2 (beta):
 - Function flashcards (partial)
 - Test/Quiz mode (partial)
 - More developed UI (definitely not CLI, but not necessarily pretty either)
 
-#### Demo 3 (release):
+### Demo 3 (release):
 - Bug-free (as far as we can tell)
 - All planned features complete
 - Production UI complete
