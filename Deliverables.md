@@ -67,4 +67,4 @@ Features in this section are to be implemented only after the release project is
 ### Demo 3 (release):
 - Bug-free (as far as we can tell)
 - All planned features complete
-- Production UI complete
+- UI ready for non-technical users
