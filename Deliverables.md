@@ -16,20 +16,19 @@
 
 By the end of this project, we aim to have all of these features. 
 > [!NOTE]
->_Italicized_ items are non-negotiable and cannot be dropped or postponed to a future update without crippling the release version.
+>_**Emphasized**_ items are non-negotiable and cannot be dropped or postponed to a future update without crippling the release version.
 
-- _Flashcards — create and use digital flashcards_
-  - _Save (and load) flashcard decks_
-  - _Edit existing decks_
-  - _"definition" flashcards — expect the answer to be an exact match_
-  - _"concept" flashcards — user-graded, answer may not be an exact match but should identify key points_
+- _**Flashcards — create and use digital flashcards**_
+  - _**Save (and load) flashcard decks**_
+  - _**Edit existing decks**_
+  - _**"definition" flashcards — expect the answer to be an exact match**_
+  - _**"concept" flashcards — user-graded, answer may not be an exact match but should identify key points**_
   - "function" flashcards — define a set of variables and the function that produces the answers, then randomize values each time
     - restrict answer & variables to "neat" values (must be integers, max/min values, etc)
     - display variables within a word problem (or set of word problems) provided when building
-- _Study mode — present a random flashcard's question, take user input, score response_
+- _**Study mode — present a random flashcard's question, take user input, score response**_
 - Test/Quiz mode — multiple choice/matching/fill-in-the-blank questions based on a flashcard deck
     - Define allowed question types per card and randomize from that list
-- Production UI (CSS formatting, menu navigation, animations, etc)
 
 ## Future Features
 
