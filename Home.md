@@ -14,6 +14,7 @@ Welcome to Quizlet But Good! This project aims to create a free, Quizlet-like CL
 - [[ Deliverables ]]
   - [Deliverable #1: Team Members](https://github.com/ABCambridge/quizlet/wiki/Deliverables#deliverable-1-team-members)
   - [Deliverable #2: Organization Chart](https://github.com/ABCambridge/quizlet/wiki/Deliverables#deliverable-2-organization)
+  - [Deliverable #3: Planned Features](https://github.com/ABCambridge/quizlet/wiki/Deliverables#deliverable-3-requirements)
 - Status Reports (download `.ods` files)
   - [9/26/26](https://github.com/user-attachments/files/32691557/status-report-9-26-26.ods)
 - [[ Meeting Notes ]]
