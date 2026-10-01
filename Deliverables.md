@@ -51,6 +51,8 @@ Features in this section are to be implemented only after the release project is
 
 ### Target Schedule
 
+***
+
 #### Demo 1 (prototype):
 - Required feature logic completed
 - Simple UI (could be CLI)
