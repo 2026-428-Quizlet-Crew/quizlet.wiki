@@ -70,3 +70,10 @@ Features in this section are to be implemented only after the release project is
 - Bug-free (as far as we can tell)
 - All planned features complete
 - UI ready for non-technical users
+
+## Deliverable 4: PERT and Gantt charts
+
+Note that the required features have shifted slightly from deliverable 3. This is intentional; these planned features were more realistic.
+<img width="4017" height="507" alt="pert" src="https://github.com/user-attachments/assets/743b569e-86af-4d3c-b065-15c6875da05e" />
+<img width="1920" height="2899" alt="Quizlet-but-better-gantt-20261008-2346" src="https://github.com/user-attachments/assets/5aa22760-ca9c-4840-8d75-82fa4a257604" />
+
