@@ -90,3 +90,6 @@
   <li>Work in pairs—non-hierarchal</li>
   <li>Andrew + Justin: UI & DevOps</li>
 </ul>
+
+## 10/9
+
