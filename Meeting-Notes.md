@@ -92,4 +92,4 @@
 </ul>
 
 ## 10/9
-<img width="288" height="216" alt="image" src="https://github.com/user-attachments/assets/cb727024-db24-4cdf-ad66-723ac0fa4b27" />
+<img width="576" height="432" alt="image" src="https://github.com/user-attachments/assets/cb727024-db24-4cdf-ad66-723ac0fa4b27" />
