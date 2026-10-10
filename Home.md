@@ -15,4 +15,5 @@ Welcome to `Quizlet But Good`! This project aims to create a free, Quizlet-like 
 
 - [[ Meeting Notes ]]
   - [9/22/26](https://github.com/ABCambridge/quizlet/wiki/Meeting-Notes#922)
+  - [10/9/26](https://github.com/ABCambridge/quizlet/wiki/Meeting-Notes#109)
 
