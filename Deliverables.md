@@ -81,5 +81,5 @@ if the images fail to embed, the image can be also found [here](https://ganttper
 <img width="602" height="77" alt="pert" src="https://github.com/user-attachments/assets/743b569e-86af-4d3c-b065-15c6875da05e" />
 
 <br>
-<img width="284" height="580" alt="Quizlet-but-better-gantt-20261008-2346" src="https://github.com/user-attachments/assets/5aa22760-ca9c-4840-8d75-82fa4a257604" />
+<img width="384" height="580" alt="Quizlet-but-better-gantt-20261008-2346" src="https://github.com/user-attachments/assets/5aa22760-ca9c-4840-8d75-82fa4a257604" />
 
