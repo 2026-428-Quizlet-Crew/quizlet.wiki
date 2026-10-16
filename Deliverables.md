@@ -85,6 +85,16 @@ if the images fail to embed, the image can be also found [here](https://ganttper
 
 # Deliverable 5: Architecture and Design Document
 
+| Contents |
+|--|
+|[1. Purpose and scope](https://github.com/2026-428-Quizlet-Crew/quizlet/wiki/Deliverables/#1-purpose-and-scope)|
+|[2. Goals and Quality Requirements](https://github.com/2026-428-Quizlet-Crew/quizlet/wiki/Deliverables/#2-goals-and-quality-requirements)|
+|[3. Architecture Overview](https://github.com/2026-428-Quizlet-Crew/quizlet/wiki/Deliverables/#3-architecture-overview)|
+|[4. Subsystems in detail](https://github.com/2026-428-Quizlet-Crew/quizlet/wiki/Deliverables/#4-subsystems-in-detail)|
+|[5. Data Design](https://github.com/2026-428-Quizlet-Crew/quizlet/wiki/Deliverables/#5-data-design)|
+|[6. Deployment, support, and cost](https://github.com/2026-428-Quizlet-Crew/quizlet/wiki/Deliverables/#6-deployment-support-and-cost)|
+|[7. Hard problems and risks](https://github.com/2026-428-Quizlet-Crew/quizlet/wiki/Deliverables/#7-hard-problems-and-risks)|
+
 ## 1. Purpose and scope
 
 Quizlet BB is a customizable flashcard website that, other than a remote database, runs entirely on the client. Its main distinction is that users can create custom flashcards (using TypeScript/JavaScript) that follow the project’s interface, then have the app render and display them.
@@ -201,13 +211,13 @@ Our current model has the following objects:
 
 It is vital that all interfaces remain as stable as possible in order to prevent custom cards from becoming obsolete across versions.
 
-## 7. Deployment, support, and cost
+## 6. Deployment, support, and cost
 
 The website will use Next.js and deploy on Vercel. Supabase is the planned authentication and cloud storage provider. The project will rely on free service tiers and is not intended to have long-term hosting or support commitments.
 
 The team should document how to configure deployment and required Supabase settings so another team member can reproduce the release. The design should also make the export/import path usable if hosted access ends, so that interested users can continue to use their flashcards (by cloning our repository). 
 
-## 8. Hard problems and risks
+## 7. Hard problems and risks
 
 1. **Sandboxing user-written cards.** Custom code must be isolated from user data and app credentials while still being able to render and grade a card. This is the largest architectural risk and should be tested before building many card types.
 2. **Defining a durable custom-card interface.** The interface must support rendering, input, grading, and multiple grading scales. Changes to it may break existing custom cards, so its contract and versioning need early attention.
