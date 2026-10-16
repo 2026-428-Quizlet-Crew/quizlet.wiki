@@ -71,7 +71,7 @@ Features in this section are to be implemented only after the release project is
 - All planned features complete
 - UI ready for non-technical users
 
-## Deliverable 4: PERT and Gantt charts
+# Deliverable 4: PERT and Gantt charts
 
 Note that the required features have shifted slightly from deliverable 3. This is intentional; these planned features were more realistic.
 
