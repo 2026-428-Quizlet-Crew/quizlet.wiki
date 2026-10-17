@@ -18,3 +18,4 @@ Welcome to `Quizlet But Better`! This project aims to create a free, Quizlet-lik
 - [[ Meeting Notes ]]
   - [9/22/26](https://github.com/ABCambridge/quizlet/wiki/Meeting-Notes#922)
   - [10/9/26](https://github.com/ABCambridge/quizlet/wiki/Meeting-Notes#109)
+  - [10/16/26](https://github.com/ABCambridge/quizlet/wiki/Meeting-Notes#1017)
