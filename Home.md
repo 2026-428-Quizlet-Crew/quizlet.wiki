@@ -13,6 +13,7 @@ Welcome to `Quizlet But Better`! This project aims to create a free, Quizlet-lik
   - [9/26/26](https://github.com/user-attachments/files/32691557/status-report-9-26-26.ods)
   - [10/3/26](https://github.com/user-attachments/files/33017744/status-report-10-3-26.ods)
   - [10/10/26](https://github.com/user-attachments/files/33296774/status-report-10-10-26.ods)
+  - [10/17/26](https://github.com/user-attachments/files/33610708/status-report-10-17-26.ods)
 
 - [[ Meeting Notes ]]
   - [9/22/26](https://github.com/ABCambridge/quizlet/wiki/Meeting-Notes#922)
