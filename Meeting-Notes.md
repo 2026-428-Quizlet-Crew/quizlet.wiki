@@ -93,3 +93,17 @@
 
 ## 10/9
 <img width="576" height="432" alt="image" src="https://github.com/user-attachments/assets/cb727024-db24-4cdf-ad66-723ac0fa4b27" />
+
+## 10/16
+- Architecture is set in stone, look at the graphs folder in GitHub to see how it works. Follow the linter rules.
+
+For this week:
+- Playwright/Jest tests
+  - Anna
+  - Brayden
+  - Justin
+  - Ethan
+- CI/CD pipeline with Vercel migration
+  - Andrew
+- Quiz loop
+  - Connor
