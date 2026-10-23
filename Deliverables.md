@@ -224,3 +224,28 @@ The team should document how to configure deployment and required Supabase setti
 3. **Saving and transferring decks.** localStorage, Supabase, and exported files must represent decks consistently. Import should validate files and report unsupported or invalid content without silently losing work.
 4. **Maintaining consistent grading behavior.** The app must support self-grading for concept cards and grading implemented by custom cards while giving users understandable results.
 5. **Testing the function-card example.** Because it is intended as an extensive test of the custom-card system, it should exercise configuration, randomized values, prompt display, answer generation, and grading.
+
+# Deliverable 6: Test/Quality Assurance Plan
+
+## Aims
+
+It is impossible to build a bug-free system within the time/budget constraints we are working under. Our goal is to ensure that the bugs that do remain are limited in scope and severity. Additionally, a number of our group members have discussed the idea of forking our project at the end of the semester and building in additional functionality for their own benefit, so we will need to ensure that our codebase is simple to understand (especially since developers are a critical part of our target user group.
+
+## Automated Processes (day-to-day):
+
+We have a number of automated processes that will be run on each push, commit, and PR. These processes must succeed before any push is approved, and can also be run at any time by a developer.
+
+1. Testing — In order to ensure consistent functionality across changes, it is important that each component, in the same PR it is implemented in, have an accompanying unit test that validates whether it properly implements its appropriate interface. These will be via Jest, and have a minimum code coverage requirement (likely 80%, though adjustments may be made). While code coverage is not a perfect metric to measure tests with, it will help ensure a minimum benchmark to be met. Additionally, we will use Playwright to write an integration/E2E test for each feature as it is completed. These will serve as smoke tests to ensure the system as a whole is functioning properly, while more comprehensive testing will be left to the unit tests.
+
+2. Linting and Code Quality — We will be using ESLint to enforce various coding conventions, as well as catch common code smells like unused variables, unreachable imports, and others. Also, we’ve added Dependency Cruiser to enforce the file/module structure rules laid out in our architectural document, as well as graph each module’s file structure and dependencies. Dependency Cruiser will help prevent circular dependencies, out-of-bounds imports, avoid dependencies on test code, and a few other dependency rules (see the config file for exact details). We’ve configured it to automatically diagram our dependency structure, which can help reveal where components and systems are tightly-coupled (and where they aren’t).
+
+## Scheduled QA (big picture):
+
+During the scheduling process, we dedicated around 60% of our time to planned testing, debugging, or other required maintenance processes. 
+
+For the first demo, we plan to have almost all of the necessary (and extremely simple) functionality for a standard quiz/flashcard app. The main purpose here is to serve as a proof-of-concept of our architecture and the broader details of the system interfaces so that their functionality can be proven before we are too far along to make changes (at the time of writing, this has proven to be a good decision—issues have arisen that were corrected in a few minutes, but might have taken weeks if done later).
+By the second demo, we will have entirely finished the functionality of our website. All the features that we want present will be implemented—cloud saving, uploading and running custom flashcard code—and our interfaces will be mostly finalized. We should be fairly confident that our system works at this point, thanks to the concurrent development of unit and integration tests, though we will likely be aware of many non-critical bugs that could be fixed.
+
+The entirety of our development for the third demo will involve identifying and fixing bugs, as well as actually using the website to help identify (and correct) pain points in its use. Our team will be building at least one custom flashcard that has a significant degree of complexity. The aim here is to understand how the process will look from the user’s perspective and see what problems they might encounter. At this stage, we may also reach out to friends and family and invite them to try our website (similar to Early Access in many video games). By getting real-world users, we’ll be able to see how our app actually behaves in the real world with many different configurations and receive feedback or learn of bugs that could go unnoticed otherwise. We’ll already know the app works thanks to our work for demo 2, but by the time of our final demo, we’ll be able to say that it works *well*.
+
+
