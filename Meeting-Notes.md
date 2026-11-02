@@ -107,3 +107,7 @@ For this week:
   - Andrew
 - Quiz loop
   - Connor
+
+## 10/30
+
+<img width="2880" height="2160" alt="image" src="https://github.com/user-attachments/assets/9bdced2b-7975-4067-b61e-8541b8704117" />
